@@ -1,0 +1,21 @@
+HOD
+Dr.Amina 123
+
+TEACHERS
+Mam Tayabba 123
+Mam Sehrish 123
+Dr.Amina 123
+Mam Mariam 123
+Sir Usama 123
+Mam Sara 123
+Sir Aqib 123
+Mam Amina 123
+
+STUDENTS
+Muneeb 123
+Rehan 123
+Awais 123
+Ali 123
+Ahmad 123
+Abdullah 123
+Hamza 123

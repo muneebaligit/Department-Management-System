@@ -1,0 +1,719 @@
+COMPLETE AI ROADMAP — BEGINNER TO ADVANCED
+
+0. UNDERSTAND AI
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Large Language Models (LLMs)
+- Computer Vision
+- Natural Language Processing (NLP)
+- Reinforcement Learning
+- Robotics
+- AI Agents
+
+1. PYTHON
+Learn:
+- Variables, data types, strings
+- Lists, tuples, sets, dictionaries
+- Conditions and loops
+- Functions and lambda
+- Modules and packages
+- Exceptions and file handling
+- Object-oriented programming
+- Decorators, generators, iterators
+- Virtual environments
+- APIs and JSON
+- Git/GitHub
+Libraries:
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- SciPy
+Projects:
+- Calculator
+- Number guessing game
+- To-do application
+- Expense tracker
+- CSV analyzer
+- API application
+- Data visualization dashboard
+
+2. MATHEMATICS FOR AI
+Linear Algebra:
+- Scalars, vectors, matrices
+- Matrix operations
+- Dot product
+- Transpose and inverse
+- Eigenvalues and eigenvectors
+- Vector spaces
+
+Calculus:
+- Functions and limits
+- Derivatives
+- Partial derivatives
+- Gradients
+- Chain rule
+- Optimization
+- Gradient descent
+
+Probability:
+- Probability basics
+- Conditional probability
+- Bayes' theorem
+- Random variables
+- Expected value and variance
+- Probability distributions
+
+Statistics:
+- Mean, median, mode
+- Variance and standard deviation
+- Correlation and covariance
+- Sampling
+- Hypothesis testing
+- Confidence intervals
+
+3. DATA SCIENCE
+Learn:
+- Data collection
+- Data cleaning
+- Missing values
+- Outliers
+- Feature engineering
+- Data visualization
+- Exploratory Data Analysis (EDA)
+- Train/validation/test datasets
+- Data leakage
+
+Tools:
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter
+- SQL
+
+SQL:
+- SELECT
+- WHERE
+- GROUP BY
+- ORDER BY
+- JOIN
+- HAVING
+- Subqueries
+- CTEs
+- Window functions
+
+Projects:
+- Sales analysis
+- Customer analysis
+- Stock/data analysis
+- Student performance analysis
+- E-commerce analytics
+
+4. MACHINE LEARNING
+Supervised Learning:
+Regression:
+- Linear Regression
+- Polynomial Regression
+- Ridge
+- Lasso
+
+Classification:
+- Logistic Regression
+- K-Nearest Neighbors
+- Decision Trees
+- Random Forest
+- Gradient Boosting
+- XGBoost
+- LightGBM
+- Support Vector Machines
+
+Unsupervised Learning:
+- K-Means
+- Hierarchical Clustering
+- DBSCAN
+- PCA
+- Dimensionality reduction
+- Anomaly detection
+
+Important concepts:
+- Features and labels
+- Training and inference
+- Overfitting and underfitting
+- Bias/variance
+- Cross-validation
+- Regularization
+- Hyperparameters
+- Feature scaling
+- Model evaluation
+
+Classification metrics:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+- Confusion matrix
+
+Regression metrics:
+- MAE
+- MSE
+- RMSE
+- R²
+
+Main library:
+- scikit-learn
+
+Projects:
+- House-price predictor
+- Spam classifier
+- Customer churn predictor
+- Fraud detection
+- Customer segmentation
+- Recommendation system
+
+5. DEEP LEARNING
+Learn:
+- Neurons
+- Weights and bias
+- Activation functions
+- Forward propagation
+- Loss functions
+- Backpropagation
+- Gradient descent
+- Learning rate
+- Batch size
+- Epochs
+
+Activation functions:
+- ReLU
+- Sigmoid
+- Tanh
+- Softmax
+- GELU
+
+Loss functions:
+- MSE
+- Binary cross entropy
+- Categorical cross entropy
+
+6. PYTORCH
+Learn:
+- Tensors
+- Datasets
+- DataLoaders
+- Autograd
+- Neural network modules
+- Optimizers
+- Training loops
+- Validation
+- GPU training
+- Model saving/loading
+
+Projects:
+- MNIST digit classifier
+- Fashion-MNIST classifier
+- Image classifier
+- Sentiment classifier
+- Tabular neural network
+
+7. COMPUTER VISION
+Image processing:
+- Pixels
+- RGB
+- Image resizing
+- Normalization
+- Augmentation
+- Filters
+- Edge detection
+
+CNNs:
+- Convolution
+- Kernels
+- Stride
+- Padding
+- Pooling
+- Feature maps
+
+Modern computer vision:
+- Transfer learning
+- ResNet
+- EfficientNet
+- Vision Transformers
+- Object detection
+- Image segmentation
+
+Object detection concepts:
+- YOLO
+- Faster R-CNN
+- DETR
+
+Projects:
+- Object classifier
+- Traffic-sign detector
+- Plant-disease classifier
+- Object detection application
+- Document/image analyzer
+
+8. NATURAL LANGUAGE PROCESSING
+Fundamentals:
+- Tokenization
+- Stemming
+- Lemmatization
+- Stop words
+- Bag of Words
+- TF-IDF
+- Word embeddings
+
+Then:
+- Word2Vec
+- GloVe
+- RNN
+- LSTM
+- GRU
+
+Move toward Transformers after understanding the fundamentals.
+
+9. TRANSFORMERS
+Learn:
+- Attention
+- Query, Key, Value
+- Attention scores
+- Self-attention
+- Multi-head attention
+- Transformer architecture
+- Encoder
+- Decoder
+- Encoder-decoder architecture
+- Causal language modeling
+- Masked language modeling
+- Tokenization
+- Embeddings
+- Positional information
+- Feed-forward networks
+- Normalization
+
+10. LARGE LANGUAGE MODELS (LLMs)
+Learn:
+- GPT-style models
+- BERT-style models
+- Tokenizers
+- Embeddings
+- Context windows
+- Parameters
+- Pretraining
+- Fine-tuning
+- Instruction tuning
+- RLHF
+- Preference optimization
+- Quantization
+
+Understand the difference between:
+- Training
+- Fine-tuning
+- Inference
+- Prompting
+- RAG
+- Agents
+
+11. GENERATIVE AI
+Learn how AI generates:
+- Text
+- Images
+- Audio
+- Video
+- Code
+
+Concepts:
+- Foundation models
+- Multimodal models
+- Diffusion models
+- Text-to-image
+- Text-to-video
+- Speech-to-text
+- Text-to-speech
+- Vision-language models
+
+12. EMBEDDINGS + VECTOR DATABASES
+Learn:
+- Embeddings
+- Cosine similarity
+- Semantic search
+- Chunking
+- Metadata
+- Vector databases
+- Retrieval
+
+Technologies:
+- FAISS
+- Qdrant
+- Weaviate
+- Milvus
+- pgvector
+
+Basic flow:
+Text
+-> Embedding model
+-> Vector
+-> Vector database
+-> Similarity search
+-> Relevant information
+
+13. RAG — RETRIEVAL-AUGMENTED GENERATION
+Architecture:
+Documents
+-> Chunking
+-> Embeddings
+-> Vector Database
+-> User Question
+-> Retrieve Relevant Information
+-> LLM
+-> Answer
+
+Learn:
+- Basic RAG
+- Hybrid search
+- Reranking
+- Metadata filtering
+- Query rewriting
+- Context compression
+- Evaluation
+- Advanced RAG
+
+Projects:
+- PDF chatbot
+- University knowledge assistant
+- Company-document assistant
+- Research-paper assistant
+- Customer-support bot
+
+14. AI ENGINEERING
+Learn:
+- REST APIs
+- FastAPI
+- Flask basics
+- Authentication
+- Databases
+- Docker
+- Git
+- CI/CD
+- Cloud deployment
+- Logging
+- Monitoring
+
+Architecture:
+Frontend
+-> API
+-> AI application
+-> Model
+-> Database / Vector DB
+
+15. AI AGENTS
+Learn:
+- Tool calling
+- Function calling
+- Planning
+- Memory
+- State management
+- Agent loops
+- Multi-agent systems
+- Human-in-the-loop
+- Agent evaluation
+- Guardrails
+
+Example:
+User
+-> AI Agent
+-> Understand task
+-> Choose tool
+-> Call API / Database / Search
+-> Observe result
+-> Continue
+-> Final answer
+
+Projects:
+- Research agent
+- Coding assistant
+- Data-analysis agent
+- Productivity agent
+- Multi-tool customer-support agent
+
+16. FINE-TUNING LLMs
+Learn:
+- Dataset preparation
+- Instruction datasets
+- Supervised fine-tuning
+- LoRA
+- QLoRA
+- PEFT
+- Quantization
+- Evaluation
+
+Know when to use:
+Prompting -> Better instructions
+RAG -> External/current/private knowledge
+Fine-tuning -> Specialized behavior or patterns
+
+17. MLOps
+Learn:
+- Model versioning
+- Data versioning
+- Experiment tracking
+- Model registry
+- Deployment
+- Monitoring
+- Model drift
+- Data drift
+- CI/CD
+- Cloud infrastructure
+
+Tools/concepts:
+- Docker
+- Kubernetes
+- MLflow
+- GitHub Actions
+- Cloud platforms
+- Monitoring
+
+18. CLOUD + AI
+Learn at least one major cloud ecosystem.
+
+Understand:
+- Compute
+- Storage
+- Databases
+- GPUs
+- Containers
+- Serverless
+- Networking
+- IAM/security
+- Model APIs
+
+19. AI SAFETY & SECURITY
+Learn:
+- Prompt injection
+- Data leakage
+- Jailbreaks
+- Hallucinations
+- Model misuse
+- Privacy
+- Authentication
+- Authorization
+- Secure tool calling
+- Data poisoning
+- Adversarial attacks
+- Responsible AI
+- AI evaluation
+
+20. ADVANCED AI RESEARCH
+Deep Learning:
+- CNNs
+- RNNs
+- Transformers
+- Attention
+- Representation learning
+- Self-supervised learning
+
+Advanced topics:
+- Reinforcement Learning
+- Generative modeling
+- Diffusion
+- Multimodal learning
+- Knowledge representation
+- Graph neural networks
+- Self-supervised learning
+- Meta-learning
+- Continual learning
+- AI alignment
+- Interpretability
+
+21. REINFORCEMENT LEARNING
+Learn:
+- Agent
+- Environment
+- State
+- Action
+- Reward
+- Policy
+- Value function
+- Q-function
+
+Then:
+- Q-learning
+- Deep Q Networks
+- Policy gradients
+- Actor-critic
+- PPO
+- RLHF concepts
+
+Projects:
+- Game-playing agent
+- Grid-world agent
+- Robotics simulation
+
+22. LEARN TO READ AI RESEARCH PAPERS
+Understand:
+- Abstract
+- Problem
+- Previous work
+- Method
+- Experiments
+- Results
+- Limitations
+
+Eventually reproduce papers yourself.
+
+23. BUILD A SERIOUS AI PORTFOLIO
+
+Beginner:
+1. Data analysis project
+2. ML prediction project
+3. Classification project
+
+Intermediate:
+4. Computer vision project
+5. NLP project
+6. Recommendation system
+
+Advanced:
+7. RAG application
+8. LLM application
+9. AI agent
+10. Fine-tuned model
+11. Production AI API
+12. End-to-end AI system
+
+Research:
+13. Reproduce an AI paper
+14. Modify the method
+15. Run experiments
+16. Publish findings
+
+COMPLETE LEARNING ORDER
+
+AI
+|
++-- Programming
+|   +-- Python
+|   +-- Git/GitHub
+|
++-- Mathematics
+|   +-- Linear Algebra
+|   +-- Probability
+|   +-- Statistics
+|   +-- Calculus
+|
++-- Data Science
+|   +-- NumPy
+|   +-- Pandas
+|   +-- SQL
+|   +-- Visualization
+|
++-- Machine Learning
+|
++-- Deep Learning
+|   +-- Neural Networks
+|   +-- PyTorch
+|
++-- Specializations
+|   +-- Computer Vision
+|   +-- NLP
+|   +-- Reinforcement Learning
+|
++-- Transformers
+|
++-- LLMs
+|
++-- Generative AI
+|
++-- Embeddings + RAG
+|
++-- AI Agents
+|
++-- Fine-tuning
+|
++-- AI Engineering
+|
++-- MLOps
+|
++-- Cloud Deployment
+|
++-- Advanced AI Research
+
+12-MONTH PRACTICAL ROADMAP
+
+Month 1:
+- Python
+
+Month 2:
+- Python + NumPy/Pandas + SQL
+
+Month 3:
+- Mathematics + Data Science
+
+Month 4:
+- Machine Learning
+
+Month 5:
+- Advanced ML + projects
+
+Month 6:
+- Neural Networks + PyTorch
+
+Month 7:
+- Deep Learning
+
+Month 8:
+- Computer Vision + NLP
+
+Month 9:
+- Transformers + LLMs
+
+Month 10:
+- Generative AI + RAG
+
+Month 11:
+- AI Agents + deployment
+
+Month 12:
+- Portfolio + specialization
+
+AI CAREER PATHS
+
+AI Engineer:
+Python -> ML -> Deep Learning -> LLMs -> RAG -> Agents -> APIs -> Cloud -> MLOps
+
+ML Engineer:
+Python -> Math -> ML -> Deep Learning -> PyTorch -> MLOps -> Deployment
+
+AI Researcher:
+Math -> ML -> Deep Learning -> Research papers -> Transformers -> Advanced architectures -> Experiments
+
+Computer Vision Engineer:
+Python -> ML -> Deep Learning -> CNNs -> Vision Transformers -> Detection -> Segmentation
+
+LLM / Generative AI Engineer:
+Python -> ML fundamentals -> Deep Learning -> Transformers -> LLMs -> RAG -> Fine-tuning -> Agents -> Production
+
+Data Scientist:
+Python -> SQL -> Statistics -> Data Analysis -> ML -> Experimentation -> Business Intelligence
+
+MOST IMPORTANT PATH
+
+Python
+-> Math
+-> Data
+-> Machine Learning
+-> Deep Learning
+-> PyTorch
+-> Transformers
+-> LLMs
+-> RAG
+-> Agents
+-> Deployment
+-> Specialization
+
+IMPORTANT:
+Do not try to master every AI branch at once. Build projects while learning. A strong portfolio of real AI projects is more valuable than simply completing many courses.
